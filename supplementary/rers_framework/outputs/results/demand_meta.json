@@ -1,0 +1,55 @@
+{
+  "zones": 568,
+  "outline_area_km2": 586.5060545734352,
+  "grid_origin": [
+    125000.0,
+    4364000.0
+  ],
+  "zone_size_m": 1000.0,
+  "coastal_zone_share": 0.3609154929577465,
+  "core_node_offset_m": 187.08045825349757,
+  "census_settlements": 322,
+  "census_total_population": 101600.0,
+  "census_included_settlements": 276,
+  "census_included_inhabited": 270,
+  "census_included_population": 98127.0,
+  "census_excluded_settlements": 46,
+  "census_excluded_population": 3473.0,
+  "census_far_settlements": 46,
+  "census_snap_median_m": 46.05570555741528,
+  "census_snap_popweighted_m": 43.2644571673058,
+  "census_snap_p95_m": 340.9989863933598,
+  "census_snap_max_inhabited_m": 752.3917032917774,
+  "census_pop_within_100m": 0.9641994558072702,
+  "census_populated_zones": 418,
+  "census_populated_zones_points": 224,
+  "census_spread_settlements": 237,
+  "census_spread_pop_share": 0.9848054052401479,
+  "census_populated_nodes": 5437,
+  "census_res_km_used": 565.6002765232503,
+  "census_settlement_nodes": 5437,
+  "census_largest_settlement": "\u039a\u03ad\u03c1\u03ba\u03c5\u03c1\u03b1,\u03b7",
+  "census_largest_share": 0.23990339050414258,
+  "census_excluded_groups": [
+    {
+      "unit": "320103",
+      "size": 4,
+      "sum": 447.0
+    },
+    {
+      "unit": "320104",
+      "size": 6,
+      "sum": 174.0
+    },
+    {
+      "unit": "320105",
+      "size": 7,
+      "sum": 386.0
+    },
+    {
+      "unit": "320400",
+      "size": 29,
+      "sum": 2466.0
+    }
+  ]
+}

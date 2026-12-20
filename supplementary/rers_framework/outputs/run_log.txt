@@ -1,0 +1,58 @@
+[    0.0s] E1  building road graph
+[   13.0s]     nodes 8613 edges 9843 km 1827.1 circuity median 1.387
+[   13.0s] E2  demand zones and scenarios
+[   17.0s]     zones 568 candidates 4735 baseline demand: census
+[   17.1s]     centralised baseline mean 15.04 km, coverage 0.364
+[   17.1s] E3  budget sweep (baseline demand)
+[   39.8s]     p= 1  pmed 13.464 (LR gap -0.000%, Lagrangian bound)  pcenter R*=43.78  MCLP 45.3%
+[   75.8s]     p= 2  pmed 9.351 (LR gap 0.000%, Lagrangian bound)  pcenter R*=25.28  MCLP 52.5%
+[  101.4s]     p= 3  pmed 6.400 (LR gap 0.000%, Lagrangian bound)  pcenter R*=19.33  MCLP 58.8%
+[  130.0s]     p= 4  pmed 5.460 (LR gap 0.000%, Lagrangian bound)  pcenter R*=17.41  MCLP 64.2%
+[  150.2s]     p= 5  pmed 4.845 (LR gap 0.000%, Lagrangian bound)  pcenter R*=14.20  MCLP 68.8%
+[  360.8s]     p= 6  pmed 4.411 (LR gap 1.349%, LR fixing + MILP)  pcenter R*=12.73  MCLP 72.6%
+[  519.9s]     p= 7  pmed 4.037 (LR gap 0.651%, LR fixing + MILP)  pcenter R*=11.65  MCLP 76.4%
+[  587.8s]     p= 8  pmed 3.722 (LR gap 0.221%, LR fixing + MILP)  pcenter R*=10.88  MCLP 79.6%
+[  824.6s]     p= 9  pmed 3.456 (LR gap 1.062%, LR fixing + MILP)  pcenter R*=9.44  MCLP 82.6%
+[  877.6s]     p=10  pmed 3.221 (LR gap 0.114%, LR fixing + MILP)  pcenter R*=9.28  MCLP 84.9%
+[  922.5s]     p=11  pmed 3.004 (LR gap 0.024%, LR fixing + MILP)  pcenter R*=9.03  MCLP 87.2%
+[  974.3s]     p=12  pmed 2.828 (LR gap 0.015%, LR fixing + MILP)  pcenter R*=8.74  MCLP 89.0%
+[ 1043.2s]     p=13  pmed 2.686 (LR gap 0.449%, LR fixing + MILP)  pcenter R*=8.14  MCLP 90.8%
+[ 1859.6s]     p=14  pmed 2.563 (LR gap 2.074%, LR fixing + MILP)  pcenter R*=7.63  MCLP 92.6%
+[ 2331.2s]     p=15  pmed 2.440 (LR gap 2.054%, LR fixing + MILP)  pcenter R*=7.23  MCLP 94.1%
+[ 3077.3s]     p=16  pmed 2.331 (LR gap 2.461%, LR fixing + MILP)  pcenter R*=6.88  MCLP 95.5%
+[ 3165.8s]     p=17  pmed 2.222 (LR gap 0.145%, LR fixing + MILP)  pcenter R*=6.78  MCLP 96.4%
+[ 3489.1s]     p=18  pmed 2.130 (LR gap 1.737%, LR fixing + MILP)  pcenter R*=6.66  MCLP 97.2%
+[ 3824.2s]     p=19  pmed 2.046 (LR gap 2.107%, LR fixing + MILP)  pcenter R*=6.28  MCLP 97.9%
+[ 4208.6s]     p=20  pmed 1.964 (LR gap 1.178%, LR fixing + MILP)  pcenter R*=6.15  MCLP 98.5%
+[ 4208.6s]     p=21  pmed 1.884 (LR gap 1.243%, LR fixing + MILP)  pcenter R*=5.76  MCLP 99.0%
+[ 4208.6s]     p=22  pmed 1.819 (LR gap 0.996%, LR fixing + MILP)  pcenter R*=5.68  MCLP 99.4%
+[ 4208.6s]     p=23  pmed 1.755 (LR gap 0.205%, LR fixing + MILP)  pcenter R*=5.58  MCLP 99.6%
+[ 4208.6s]     p=24  pmed 1.695 (LR gap 0.009%, LR fixing + MILP)  pcenter R*=5.48  MCLP 99.8%
+[ 4208.6s]     p=25  pmed 1.646 (LR gap 0.860%, LR fixing + MILP)  pcenter R*=5.31  MCLP 100.0%
+[ 4208.7s] E4  aggregation error (zone vs node level)
+[ 4209.1s] E4b resident population access (node level, census)
+[ 4209.1s] E5  benchmark strategies
+[ 4209.4s] E6  coverage radius sensitivity and LSCP
+[ 4232.8s]     S=3 km  LSCP=57  coverable=100.00%
+[ 4344.5s]     S=5 km  LSCP=27  coverable=100.00%
+[ 4484.2s]     S=8 km  LSCP=14  coverable=100.00%
+[ 4661.6s]     S=10 km  LSCP=9  coverable=100.00%
+[ 4661.6s] E7  population and emergency-demand scenarios
+[ 4712.7s]     scenario uniform done
+[ 4803.2s]     scenario road done
+[ 4851.2s]     scenario sip done
+[ 4920.0s]     scenario census_pt done
+[ 4999.7s]     scenario census done
+[ 5071.7s]     scenario ageing done
+[ 5146.8s]     scenario seasonal done
+[ 5146.8s]     stochastic demand replicates
+[ 5276.3s] E8  impedance sensitivity (travel time, Euclidean)
+[ 5304.2s] E9  resilience
+[ 5321.1s]     p-median done
+[ 5338.1s]     p-center done
+[ 5354.4s]     MCLP done
+[ 5354.4s] Figures
+[ 5365.1s] GIS export
+[ 5365.4s] AED positioning points -> shapefiles
+[ 5366.0s]     AED shapefiles: AED_p10_pmedian.shp, AED_p10_pcenter.shp, AED_p10_mclp.shp, AED_stations_all.shp, settlements_access_p10.shp
+[ 5368.0s] done.

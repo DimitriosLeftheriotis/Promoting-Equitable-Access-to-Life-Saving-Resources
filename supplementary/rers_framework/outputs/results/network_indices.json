@@ -1,0 +1,28 @@
+{
+  "nodes": 8613,
+  "edges": 9843,
+  "length_km": 1827.051039513077,
+  "mean_edge_length_m": 185.61932739135193,
+  "median_edge_length_m": 99.89869769624295,
+  "mean_degree": 2.285614768373389,
+  "dead_ends": 2571,
+  "pseudo_nodes_deg2": 1307,
+  "junctions_deg3plus": 4735,
+  "beta_index": 1.1428073841866946,
+  "cyclomatic_number": 1231,
+  "alpha_index": 0.07148249230590559,
+  "gamma_index": 0.38102427128091976,
+  "km_by_class": {
+    "primary": 79.35117359486208,
+    "secondary": 360.704899478364,
+    "tertiary": 321.7294356046012,
+    "unclassified": 410.00984937602027,
+    "residential": 655.2052729432658,
+    "connector": 0.05040851596373976
+  },
+  "weighted_diameter_km": 90.13560223303568,
+  "mean_shortest_path_km": 25.63847498094563,
+  "circuity_median": 1.3867527990097888,
+  "circuity_mean": 1.4550209753871692,
+  "circuity_p90": 1.7324532852478445
+}

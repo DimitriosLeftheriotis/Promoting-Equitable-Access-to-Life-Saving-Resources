@@ -1,0 +1,40 @@
+{
+  "raw_nodes": 8682,
+  "raw_edges": 9929,
+  "raw_length_km": 1847.903980813562,
+  "raw_km_by_class": {
+    "primary": 79.35117359486208,
+    "secondary": 360.704899478364,
+    "tertiary": 321.9055587520511,
+    "unclassified": 421.47945931538567,
+    "residential": 664.462889672899
+  },
+  "raw_edges_by_class": {
+    "unclassified": 1397,
+    "residential": 5067,
+    "secondary": 1697,
+    "tertiary": 1186,
+    "primary": 582
+  },
+  "max_endpoint_snap_m": 0.0,
+  "nodes_created": 0,
+  "self_loops_removed": 8,
+  "parallel_edges_removed": 36,
+  "components_raw": 28,
+  "giant_nodes_raw": 8596,
+  "isolated_nodes_raw": 0,
+  "connectors_added": 4,
+  "connectors_length_m": 50.40851596373976,
+  "components_after_repair": 24,
+  "dropped_fragments": 23,
+  "dropped_nodes": 69,
+  "dropped_length_km": 13.39369603361037,
+  "dropped_km_by_class": {
+    "unclassified": 8.17,
+    "residential": 5.22
+  },
+  "final_nodes": 8613,
+  "final_edges": 9843,
+  "final_length_km": 1827.051039513077,
+  "retained_length_share": 0.9887153545222063
+}

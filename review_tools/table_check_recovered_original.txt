@@ -1,0 +1,3 @@
+checked 84 rows; mismatches: 2
+   T2 Road exposure rho: manuscript=0.67 code=0.66
+   T2 Census points top/coast/dcore: manuscript=['78.5', '41.6', '14.85'] code=['78.4', '41.6', '14.85']
